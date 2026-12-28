@@ -46,8 +46,8 @@ From the included script, `script_text_v2.txt`:
 ## Running it
 
 ```bash
-git clone https://github.com/auishikpyne/REVE_tts.git
-cd REVE_tts/analyzer
+git clone https://github.com/auishikpyne/tts-analyzer.git
+cd tts-analyzer/analyzer
 pip install pandas numpy nltk requests tqdm openpyxl
 python3 generator.py
 ```
